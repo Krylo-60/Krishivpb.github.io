@@ -5,7 +5,7 @@
 [![Commits](https://img.shields.io/badge/Commits-840%2B-ffb700?style=flat-square&logo=git)](https://github.com/Krylo-60)
 [![License](https://img.shields.io/badge/License-MIT-00ff9d?style=flat-square)](LICENSE)
 
-Official personal master domain and developer showcase for **Krylo (`@Krylo-60`)** — 12-Year-Old Full-Stack Software Engineer, Founder of **Krylo Studios**, and Creator of **Krims Code AI** & **SMPLink SaaS**.
+Official personal master domain and developer showcase for **Krylo (`@Krylo-60`)** — Full-Stack Software Engineer, Founder of **Krylo Studios**, and Creator of **Krims Code AI** & **SMPLink SaaS**.
 
 Published live at: **[https://krylo-60.github.io](https://krylo-60.github.io)**
 
